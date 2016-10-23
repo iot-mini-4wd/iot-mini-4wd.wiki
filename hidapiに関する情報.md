@@ -1,4 +1,8 @@
-## ビルド済みバイナリ
+## Windows向けビルド済みバイナリ
+
+32bit版であれば下記から利用可能。
+Downloads→MinGW/Code::Blocksをダウンロード。
+hidapi.dllが入っている(ただし32bit版)。
 
 http://www.finchrobot.com/software/c
 
