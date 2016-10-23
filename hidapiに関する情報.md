@@ -1,8 +1,14 @@
-# ビルド済みバイナリ
+## ビルド済みバイナリ
 
 http://www.finchrobot.com/software/c
 
-# hidapi API
+## OSXでの利用
+
+brew 経由でインストール可能
+
+    brew install hidapi
+
+## hidapi API
 
 ctypeから下記を参考に設定
 
